@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <h2>Campus Events</h2>
+        <div>
+            <a href="index.html">Home</a>
+            <a href="events.html">Events</a>
+            <a href="myevents.html">My Events</a>
+            <a href="admin.html">Admin</a>
+        </div>
+    </nav>
+
+    <section>
+        <form id="registerForm">
+
+            <h2>Event Registration</h2>
+
+            <label>Student Name</label>
+            <input type="text" id="studentName" required>
+
+            <label>Roll Number</label>
+            <input type="text" id="rollNumber" required>
+
+            <label>Email</label>
+            <input type="email" id="email" required>
+
+            <label>Department</label>
+            <input type="text" id="department" required>
+
+            <label>Event Name</label>
+            <input type="text" id="selectedEvent" readonly>
+
+            <button type="submit" class="btn">Register</button>
+
+        </form>
+    </section>
+
+    <footer>
+        <p>Campus Events | College Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
