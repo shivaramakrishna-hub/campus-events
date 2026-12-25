@@ -89,5 +89,4 @@ sharing event updates.
 Web Development Academic Project
 
 ## Author
-
-Your Name
+Shiva Rama Krishna
